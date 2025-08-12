@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>(RE)VESTE - História da peça</title>
+  <style>
+    * {
+      font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: white;
+    }
+
+    header {
+      background-color: rgb(60, 134, 60);
+      color: #000000;
+      padding: 10px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: nowrap;
+      height: 70px;
+      box-sizing: border-box;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 24px;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      gap: 30px;
+    }
+
+    nav li {
+      display: inline;
+    }
+
+    nav a {
+      color: black;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 20px;
+    }
+
+    main {
+      padding: 20px;
+    }
+
+    h2 {
+      margin-bottom: 10px;
+      color: #222;
+    }
+
+    .audio-container {
+      margin: 20px 0;
+      
+    }
+    
+    .audio-container audio{
+      display:block;
+      margin:0 auto;
+      width:320px;
+      max-width:90%;
+  }
+
+    .peca-info, .costureira-info {
+      display: flex;
+      align-items: flex-start;
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+
+    .peca-info img, .costureira-info img {
+      flex-shrink: 0;
+    }
+
+    .peca-info h4, .costureira-info h4 {
+      margin: 0;
+      color: #222;
+      font-weight: normal;
+      line-height: 1.4;
+      text-align: justify;
+    }
+
+    footer {
+      background-color: rgb(60, 134, 60);
+      color: black;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 500px) {
+      header {
+        flex-direction: column;
+        text-align: center;
+      }
+      .peca-info, .costureira-info {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1><img src="revest.png" alt="Logo (RE)VESTE" style="width: 200px; height: 80px;"></h1>
+    <nav>
+      <ul>
+        <li><a href="galeria.html">Galeria de Bastidores</a></li>
+        <li><a href="nhistoria.html">Nossa História</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <p><h1 style="text-align: center;">História da peça.</h1></p>
+    <div class="audio-container">
+      <audio controls>
+        <source src="VOZ3.m4a" type="audio/mp4" style="justify-content: center;">
+      </audio>
+    </div>
+
+    <h2>Informações da peça</h2>
+    <h3 style="text-align: center;">Cropped que era saia.</h3>
+    <div class="peca-info">
+      <h4>Recentemente, decidi dar uma cara nova para uma saia antiga que já não usava mais. A ideia era transformar essa peça em algo moderno e versátil: um cropped estiloso. O processo foi simples, criativo e sustentável, mostrando que é possível renovar o guarda-roupa sem gastar muito.Para começar, escolhi a saia que tinha um tecido leve e uma estampa que eu gostava, mas que por algum motivo não combinava mais com meu estilo. A primeira etapa foi medir o comprimento ideal para o cropped. Com a saia esticada em uma superfície plana, marquei com alfinetes a altura desejada, levando em conta onde o top deveria terminar, geralmente pouco abaixo do busto. Em seguida, com uma tesoura afiada, cortei a saia exatamente na marcação feita. Como o tecido era delicado, tomei cuidado para cortar de forma reta, garantindo que o cropped ficasse alinhado. Depois disso, veio o acabamento: dobrei a borda cortada para dentro cerca de 1 cm e passei uma costura simples à máquina para evitar que o tecido desfiar. Essa transformação não só reutilizou uma peça que estava parada no armário, como também resultou em uma peça única, personalizada e cheia de estilo. Além disso, é uma prova de que com um pouco de criatividade e habilidade, é possível dar uma nova vida às roupas, economizando e contribuindo para a sustentabilidade da moda.</h4>
+    </div>
+
+    <h2>Doadora da Peça.</h2>
+    <h3 style="text-align: center;">Hadassa Wislane.</h3>
+    <div class="costureira-info">
+      <img src="hadassa.jpeg" alt="fotocostureira" style="width: 200px; height: auto;">
+      <h4>Hadassa Wislayne tem 20 anos e já vive uma rotina que muitas pessoas apenas sonham. Ela é a perfeita definição de versatilidade: modelo em ascensão no cenário regional e nacional, e aluna dedicada da Escola Técnica SENAI do Cabo. Hoje, Hadassa Wislayne representa mais do que uma carreira promissora — ela é símbolo de uma nova geração que não aceita ser definida por um único caminho. Com a cabeça erguida e os pés firmes no chão (mesmo quando calça saltos de 15cm), ela segue escrevendo sua história, com confiança, elegância e muita força.</h4>
+  </main>
+
+
+  <footer>
+    <p>&copy; 2025 (RE)VESTE. Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
